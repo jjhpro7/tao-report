@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "asset": "FLUID",
-  "generated_at": "2026-11-28T22:11:33.690110+00:00",
+  "generated_at": "2026-11-29T22:12:50.976094+00:00",
   "daily_observations": 45,
   "is_full_seven_day_sample": true,
-  "sample_based_fluid_price_change_pct": -10.97560975609756,
-  "sample_based_tvl_change_pct": 11.336129787469407,
+  "sample_based_fluid_price_change_pct": -11.111111111111116,
+  "sample_based_tvl_change_pct": 5.490934338532916,
   "revenue_30d_vs_prior_30d_pct": null,
   "dex_volume_7d_vs_prior_7d_pct": null,
   "latest_decision": {
