@@ -1,24 +1,22 @@
 {
   "schema_version": "1.0",
   "asset": "FLUID",
-  "generated_at": "2026-12-08T04:31:46.723912+00:00",
+  "generated_at": "2026-12-09T01:23:36.546483+00:00",
   "daily_observations": 45,
   "is_full_seven_day_sample": true,
-  "sample_based_fluid_price_change_pct": -27.152777777777782,
-  "sample_based_tvl_change_pct": -21.861550663989814,
+  "sample_based_fluid_price_change_pct": -29.746835443037966,
+  "sample_based_tvl_change_pct": -23.413108791823433,
   "revenue_30d_vs_prior_30d_pct": null,
   "dex_volume_7d_vs_prior_7d_pct": null,
   "latest_decision": {
-    "current_action": "REDUCE_REVIEW_REQUIRED",
+    "current_action": "HOLD_NO_ADD",
     "action_is_not_trade_execution": true,
     "buyback_verified_live": false,
     "buyback_status": "UNVERIFIED_AFTER_2026_05_PAUSE_PROPOSAL",
     "token_capture_state": "NO_MEASURED_HOLDER_DISTRIBUTION",
     "evidence_confidence": "MEDIUM",
     "price_forecast_confidence": "LOW",
-    "risk_triggers": [
-      "Combined TVL 30d change below -20%"
-    ],
+    "risk_triggers": [],
     "data_quality_warnings": [
       "최신 거버넌스 관련 제목은 검토 전까지 사실 확정 금지"
     ],
