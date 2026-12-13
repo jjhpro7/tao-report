@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "asset": "FLUID",
+  "generated_at": "2026-12-13T06:01:44.435168+00:00",
+  "market": {
+    "fluid": {
+      "price_usd": 1.012,
+      "market_cap_usd": 84731393.0,
+      "price_change_24h_pct": 0.8318,
+      "price_change_7d_pct": 2.1663,
+      "price_change_30d_pct": -46.1824,
+      "observed_at": "2026-12-13T06:00:52.000Z",
+      "volume_24h_usd": 677282.0,
+      "fdv_usd": 101235882.0,
+      "circulating_supply": 83696996.82034639,
+      "total_supply": 100000000.0,
+      "max_supply": 100000000.0,
+      "circulating_supply_pct_of_total": 83.69699682034638
+    },
+    "bitcoin": {
+      "price_usd": 48426.0,
+      "market_cap_usd": 974413988237.0,
+      "price_change_24h_pct": 2.08372,
+      "price_change_7d_pct": 10.0249,
+      "price_change_30d_pct": -29.3445,
+      "observed_at": "2026-12-13T06:00:52.000Z"
+    },
+    "ethereum": {
+      "price_usd": 1487.43,
+      "market_cap_usd": 181897001640.0,
+      "price_change_24h_pct": 2.07193,
+      "price_change_7d_pct": 6.9455,
+      "price_change_30d_pct": -22.7029,
+      "observed_at": "2026-12-13T06:00:52.000Z"
+    },
+    "fluid_vs_btc_7d_pct": -7.142565001195189,
+    "fluid_vs_btc_30d_pct": -23.83098272604398
+  },
+  "business": {
+    "combined": {
+      "tvl_usd": 672436355.0,
+      "observed_at": "2026-12-13T05:17:59+00:00",
+      "chain_tvl_usd_non_additive": {
+        "Sui": 40033017.0,
+        "Ethereum": 467698089.0,
+        "Arbitrum": 126954443.0,
+        "Polygon": 2347589.0,
+        "Base": 13242044.0,
+        "Plasma": 22161171.0
+      }
+    },
+    "lending_component": {
+      "tvl_usd": 541096122.0,
+      "observed_at": "2026-12-13T05:17:59+00:00",
+      "chain_tvl_usd_non_additive": {
+        "Sui": 40033017.25954,
+        "Ethereum": 336357856.17338,
+        "Arbitrum": 126954443.50053,
+        "Polygon": 2347589.99892,
+        "Base": 13242044.0059,
+        "Plasma": 22161171.69963
+      }
+    },
+    "dex_component": {
+      "tvl_usd": 151597937.0,
+      "observed_at": "2026-12-13T05:49:47+00:00",
+      "chain_tvl_usd_non_additive": {
+        "Polygon": 1153399.0482,
+        "Arbitrum": 18702027.11669,
+        "Base": 2452071.94682,
+        "Ethereum": 127297631.36829,
+        "Plasma": 1992808.25454
+      }
+    },
+    "protocol_fees": {
+      "status": "OBSERVED",
+      "total_24h_usd": 27607.0,
+      "total_7d_usd": 749079.0,
+      "total_30d_usd": 3790958.0,
+      "previous_7d_usd": null,
+      "previous_30d_usd": null,
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "change_7d_vs_prior_7d_pct": null,
+      "change_30d_vs_prior_30d_pct": null
+    },
+    "protocol_revenue": {
+      "status": "OBSERVED",
+      "total_24h_usd": 4283.0,
+      "total_7d_usd": 130469.0,
+      "total_30d_usd": 619912.75,
+      "previous_7d_usd": null,
+      "previous_30d_usd": null,
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "change_7d_vs_prior_7d_pct": null,
+      "change_30d_vs_prior_30d_pct": null
+    },
+    "lending_revenue_component": {
+      "status": "OBSERVED",
+      "total_24h_usd": 10075.0,
+      "total_7d_usd": 65752.0,
+      "total_30d_usd": 423148.0,
+      "previous_7d_usd": null,
+      "previous_30d_usd": null,
+      "observed_at": "2026-12-11T00:00:00+00:00",
+      "change_7d_vs_prior_7d_pct": null,
+      "change_30d_vs_prior_30d_pct": null
+    },
+    "dex_revenue_component": {
+      "status": "OBSERVED",
+      "total_24h_usd": 1177.0,
+      "total_7d_usd": 13061.0,
+      "total_30d_usd": 48031.0,
+      "previous_7d_usd": null,
+      "previous_30d_usd": null,
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "change_7d_vs_prior_7d_pct": null,
+      "change_30d_vs_prior_30d_pct": null
+    },
+    "dex_volume": {
+      "status": "OBSERVED",
+      "total_24h_usd": 65461020.0,
+      "total_7d_usd": 544510604.0,
+      "total_30d_usd": 2841859374.0,
+      "previous_7d_usd": null,
+      "previous_30d_usd": null,
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "change_7d_vs_prior_7d_pct": null,
+      "change_30d_vs_prior_30d_pct": null
+    },
+    "important": "Combined and component TVL/revenue are NOT summed. Fees are not revenue. Borrow interest paid to suppliers is not tokenholder earnings.",
+    "tvl_change_30d_pct": -15.709932000909188
+  },
+  "token_capture": {
+    "holders_revenue": {
+      "status": "OBSERVED",
+      "total_24h_usd": 0.0,
+      "total_7d_usd": 0.0,
+      "total_30d_usd": 0.0,
+      "previous_7d_usd": null,
+      "previous_30d_usd": null,
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "change_7d_vs_prior_7d_pct": null,
+      "change_30d_vs_prior_30d_pct": null
+    },
+    "actual_buybacks_usd_30d": null,
+    "actual_burns_tokens_30d": null,
+    "buyback_pause_2026_05_11": "GOVERNANCE_PROPOSAL_DOCUMENTED_NOT_LIVE_VERIFIED",
+    "token_capture_mechanism_verified_current": false,
+    "source": "https://gov.fluid.io/t/post-mortem-treasury-actions-and-forward-strategy-following-resolv-incident/1774"
+  },
+  "valuation": {
+    "fdv_to_protocol_revenue_runrate": 13.6088885089071,
+    "annualization_warning": "Last 30 days x12 is a run rate, not a forecast or corporate earnings multiple."
+  },
+  "governance_headline_watch": [
+    {
+      "title": "Increase Foundation Monthly Grant from $250,000 to $350,000",
+      "last_posted_at": "2026-08-02T15:15:10.360Z",
+      "url": "https://gov.fluid.io/t/increase-foundation-monthly-grant-from-250-000-to-350-000/1787",
+      "classification": "UNVERIFIED_HEADLINE_REQUIRES_REVIEW"
+    },
+    {
+      "title": "Security budget request",
+      "last_posted_at": "2026-01-07T17:29:28.259Z",
+      "url": "https://gov.fluid.io/t/security-budget-request/1754",
+      "classification": "UNVERIFIED_HEADLINE_REQUIRES_REVIEW"
+    },
+    {
+      "title": "Fluid Growth Vision & Community Buyback Discussion",
+      "last_posted_at": "2025-09-17T23:04:46.397Z",
+      "url": "https://gov.fluid.io/t/fluid-growth-vision-community-buyback-discussion/1691",
+      "classification": "UNVERIFIED_HEADLINE_REQUIRES_REVIEW"
+    },
+    {
+      "title": "Divest $MORPHO to buyback $FLUID",
+      "last_posted_at": "2025-01-09T04:00:04.565Z",
+      "url": "https://gov.fluid.io/t/divest-morpho-to-buyback-fluid/1105",
+      "classification": "UNVERIFIED_HEADLINE_REQUIRES_REVIEW"
+    }
+  ],
+  "source_health": {
+    "market": {
+      "status": "FRESH",
+      "url": "https://api.coingecko.com/api/v3/coins/markets",
+      "observed_at": "2026-12-13T06:00:52.000Z",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "combined_tvl": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/protocol/fluid",
+      "observed_at": "2026-12-13T05:17:59+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "lending_tvl": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/protocol/fluid-lending",
+      "observed_at": "2026-12-13T05:17:59+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "dex_tvl": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/protocol/fluid-dex",
+      "observed_at": "2026-12-13T05:49:47+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "fees": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/summary/fees/fluid?dataType=dailyFees",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "revenue": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/summary/fees/fluid?dataType=dailyRevenue",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "holders_revenue": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/summary/fees/fluid?dataType=dailyHoldersRevenue",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "lending_revenue": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/summary/fees/fluid-lending?dataType=dailyRevenue",
+      "observed_at": "2026-12-11T00:00:00+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "dex_revenue": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/summary/fees/fluid-dex?dataType=dailyRevenue",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "dex_volume": {
+      "status": "FRESH",
+      "url": "https://api.llama.fi/summary/dexs/fluid-dex",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    },
+    "governance": {
+      "status": "FETCHED_OBSERVATION_UNDATED",
+      "url": "https://gov.fluid.io/latest.json",
+      "observed_at": null,
+      "retrieved_at": "2026-12-13T06:01:44.435168+00:00"
+    }
+  },
+  "decision": {
+    "current_action": "HOLD_NO_ADD",
+    "action_is_not_trade_execution": true,
+    "buyback_verified_live": false,
+    "buyback_status": "UNVERIFIED_AFTER_2026_05_PAUSE_PROPOSAL",
+    "token_capture_state": "NO_MEASURED_HOLDER_DISTRIBUTION",
+    "evidence_confidence": "MEDIUM",
+    "price_forecast_confidence": "LOW",
+    "risk_triggers": [],
+    "data_quality_warnings": [
+      "최신 거버넌스 관련 제목은 검토 전까지 사실 확정 금지"
+    ],
+    "thesis": {
+      "F1_real_usage": "OBSERVED",
+      "F2_lending_utilization": "UNKNOWN_NO_ACTIVE_LOANS_ADAPTER",
+      "F3_protocol_revenue": "OBSERVED",
+      "F4_competitive_moat": "UNKNOWN_NOT_NORMALIZED",
+      "F5_token_value_capture": "NO_MEASURED_HOLDER_DISTRIBUTION",
+      "F6_security_solvency": "UNVERIFIED_CURRENT_EXPOSURE",
+      "F7_supply_and_valuation": "OBSERVED"
+    },
+    "invalidations_to_check": [
+      "Unresolved bad debt or deposit loss",
+      "Sustained loan/TVL contraction and revenue collapse",
+      "Governance blocks token value accrual indefinitely"
+    ]
+  },
+  "scenarios": {
+    "bear": "Revenue contraction + additional bad debt; token capture remains absent",
+    "base": "Protocol recovery, token capture unconfirmed; no numeric return forecast",
+    "bull": "Growth plus externally verified sustained buybacks or equivalent holder-rights change",
+    "confidence": "LOW",
+    "numeric_targets_locked": false
+  },
+  "methodology": "Observed data vs governance proposals vs hypothetical scenarios are distinct. No automatic trading."
+}
