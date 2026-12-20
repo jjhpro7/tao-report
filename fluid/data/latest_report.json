@@ -1,134 +1,134 @@
 {
   "schema_version": "1.0",
   "asset": "FLUID",
-  "generated_at": "2026-12-19T19:13:19.223466+00:00",
+  "generated_at": "2026-12-20T19:26:51.248314+00:00",
   "market": {
     "fluid": {
-      "price_usd": 1.16,
-      "market_cap_usd": 97500126.0,
-      "price_change_24h_pct": -2.53365,
-      "price_change_7d_pct": 19.871,
-      "price_change_30d_pct": -34.1643,
-      "observed_at": "2026-12-19T19:12:52.000Z",
-      "volume_24h_usd": 2189099.0,
-      "fdv_usd": 116491786.0,
+      "price_usd": 1.14,
+      "market_cap_usd": 95438268.0,
+      "price_change_24h_pct": -2.58572,
+      "price_change_7d_pct": 14.7309,
+      "price_change_30d_pct": -29.6732,
+      "observed_at": "2026-12-20T19:25:54.000Z",
+      "volume_24h_usd": 925039.0,
+      "fdv_usd": 114028307.0,
       "circulating_supply": 83696996.82034639,
       "total_supply": 100000000.0,
       "max_supply": 100000000.0,
       "circulating_supply_pct_of_total": 83.69699682034638
     },
     "bitcoin": {
-      "price_usd": 46861.0,
-      "market_cap_usd": 943042580271.0,
-      "price_change_24h_pct": 2.35484,
-      "price_change_7d_pct": -2.1778,
-      "price_change_30d_pct": -25.2848,
-      "observed_at": "2026-12-19T19:12:52.000Z"
+      "price_usd": 46819.0,
+      "market_cap_usd": 942175567334.0,
+      "price_change_24h_pct": -0.33008,
+      "price_change_7d_pct": -2.3091,
+      "price_change_30d_pct": -20.7137,
+      "observed_at": "2026-12-20T19:25:54.000Z"
     },
     "ethereum": {
-      "price_usd": 1545.11,
-      "market_cap_usd": 188993414298.0,
-      "price_change_24h_pct": 2.94554,
-      "price_change_7d_pct": 5.4643,
-      "price_change_30d_pct": -12.8009,
-      "observed_at": "2026-12-19T19:12:52.000Z"
+      "price_usd": 1550.76,
+      "market_cap_usd": 189674643716.0,
+      "price_change_24h_pct": 0.20961,
+      "price_change_7d_pct": 5.0426,
+      "price_change_30d_pct": -4.7234,
+      "observed_at": "2026-12-20T19:25:54.000Z"
     },
-    "fluid_vs_btc_7d_pct": 22.539668909511335,
-    "fluid_vs_btc_30d_pct": -11.884462599310442
+    "fluid_vs_btc_7d_pct": 17.44277102575571,
+    "fluid_vs_btc_30d_pct": -11.30018679141289
   },
   "business": {
     "combined": {
-      "tvl_usd": 716498683.0,
-      "observed_at": "2026-12-19T17:47:11+00:00",
+      "tvl_usd": 730353028.0,
+      "observed_at": "2026-12-20T18:48:11+00:00",
       "chain_tvl_usd_non_additive": {
-        "Base": 13363889.0,
-        "Ethereum": 484312358.0,
-        "Plasma": 22585143.0,
-        "Sui": 65135107.0,
-        "Polygon": 2325293.0,
-        "Arbitrum": 128776891.0
+        "Ethereum": 493032449.0,
+        "Polygon": 2317259.0,
+        "Sui": 67217787.0,
+        "Base": 13312755.0,
+        "Arbitrum": 132034196.0,
+        "Plasma": 22438580.0
       }
     },
     "lending_component": {
-      "tvl_usd": 581844935.0,
-      "observed_at": "2026-12-19T17:44:23+00:00",
+      "tvl_usd": 595353316.0,
+      "observed_at": "2026-12-20T18:48:11+00:00",
       "chain_tvl_usd_non_additive": {
-        "Base": 13363889.33504,
-        "Ethereum": 349658610.04242,
-        "Plasma": 22585143.0746,
-        "Sui": 65135107.84819,
-        "Polygon": 2325293.7845,
-        "Arbitrum": 128776891.04266
+        "Ethereum": 358032737.56539,
+        "Polygon": 2317259.46541,
+        "Sui": 67217787.6654,
+        "Base": 13312755.31176,
+        "Arbitrum": 132034196.36936,
+        "Plasma": 22438580.52483
       }
     },
     "dex_component": {
-      "tvl_usd": 157564229.0,
-      "observed_at": "2026-12-19T18:34:23+00:00",
+      "tvl_usd": 157780911.0,
+      "observed_at": "2026-12-20T18:12:47+00:00",
       "chain_tvl_usd_non_additive": {
-        "Plasma": 2041625.79815,
-        "Polygon": 1153265.01997,
-        "Arbitrum": 18193712.33681,
-        "Base": 2421251.24849,
-        "Ethereum": 133754374.64546
+        "Polygon": 1153388.06687,
+        "Arbitrum": 18193899.68484,
+        "Ethereum": 133973018.24575,
+        "Plasma": 2036225.95512,
+        "Base": 2424379.51696
       }
     },
     "protocol_fees": {
       "status": "OBSERVED",
-      "total_24h_usd": 188601.0,
-      "total_7d_usd": 785714.0,
-      "total_30d_usd": 3689980.0,
+      "total_24h_usd": 119902.0,
+      "total_7d_usd": 807934.0,
+      "total_30d_usd": 3643677.0,
       "previous_7d_usd": null,
       "previous_30d_usd": null,
-      "observed_at": "2026-12-19T00:00:00+00:00",
+      "observed_at": "2026-12-20T00:00:00+00:00",
       "change_7d_vs_prior_7d_pct": null,
       "change_30d_vs_prior_30d_pct": null
     },
     "protocol_revenue": {
       "status": "OBSERVED",
-      "total_24h_usd": 39266.0,
-      "total_7d_usd": 133002.0,
-      "total_30d_usd": 604243.75,
+      "total_24h_usd": 18746.0,
+      "total_7d_usd": 134336.0,
+      "total_30d_usd": 597644.75,
       "previous_7d_usd": null,
       "previous_30d_usd": null,
-      "observed_at": "2026-12-19T00:00:00+00:00",
+      "observed_at": "2026-12-20T00:00:00+00:00",
       "change_7d_vs_prior_7d_pct": null,
       "change_30d_vs_prior_30d_pct": null
     },
     "lending_revenue_component": {
       "status": "OBSERVED",
-      "total_24h_usd": 18865.0,
-      "total_7d_usd": 82801.0,
-      "total_30d_usd": 401153.0,
+      "total_24h_usd": 10519.0,
+      "total_7d_usd": 80191.0,
+      "total_30d_usd": 392392.0,
       "previous_7d_usd": null,
       "previous_30d_usd": null,
-      "observed_at": "2026-12-18T00:00:00+00:00",
+      "observed_at": "2026-12-19T00:00:00+00:00",
       "change_7d_vs_prior_7d_pct": null,
       "change_30d_vs_prior_30d_pct": null
     },
     "dex_revenue_component": {
       "status": "OBSERVED",
-      "total_24h_usd": 992.0,
-      "total_7d_usd": 10174.0,
-      "total_30d_usd": 44731.0,
+      "total_24h_usd": 641.0,
+      "total_7d_usd": 9407.0,
+      "total_30d_usd": 44181.0,
       "previous_7d_usd": null,
       "previous_30d_usd": null,
-      "observed_at": "2026-12-19T00:00:00+00:00",
+      "observed_at": "2026-12-20T00:00:00+00:00",
       "change_7d_vs_prior_7d_pct": null,
       "change_30d_vs_prior_30d_pct": null
     },
     "dex_volume": {
       "status": "OBSERVED",
-      "total_24h_usd": 75297297.0,
-      "total_7d_usd": 755054999.0,
-      "total_30d_usd": 2580136608.0,
+      "total_24h_usd": 28472204.0,
+      "total_7d_usd": 736016841.0,
+      "total_30d_usd": 2489947601.0,
       "previous_7d_usd": null,
       "previous_30d_usd": null,
-      "observed_at": "2026-12-19T00:00:00+00:00",
+      "observed_at": "2026-12-20T00:00:00+00:00",
       "change_7d_vs_prior_7d_pct": null,
       "change_30d_vs_prior_30d_pct": null
     },
     "important": "Combined and component TVL/revenue are NOT summed. Fees are not revenue. Borrow interest paid to suppliers is not tokenholder earnings.",
-    "tvl_change_30d_pct": -7.827150362283386
+    "tvl_change_30d_pct": -5.8299999792926105
   },
   "token_capture": {
     "holders_revenue": {
@@ -138,7 +138,7 @@
       "total_30d_usd": 0.0,
       "previous_7d_usd": null,
       "previous_30d_usd": null,
-      "observed_at": "2026-12-19T00:00:00+00:00",
+      "observed_at": "2026-12-20T00:00:00+00:00",
       "change_7d_vs_prior_7d_pct": null,
       "change_30d_vs_prior_30d_pct": null
     },
@@ -149,7 +149,7 @@
     "source": "https://gov.fluid.io/t/post-mortem-treasury-actions-and-forward-strategy-following-resolv-incident/1774"
   },
   "valuation": {
-    "fdv_to_protocol_revenue_runrate": 16.065782779438486,
+    "fdv_to_protocol_revenue_runrate": 15.899677721031878,
     "annualization_warning": "Last 30 days x12 is a run rate, not a forecast or corporate earnings multiple."
   },
   "governance_headline_watch": [
@@ -182,68 +182,68 @@
     "market": {
       "status": "FRESH",
       "url": "https://api.coingecko.com/api/v3/coins/markets",
-      "observed_at": "2026-12-19T19:12:52.000Z",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T19:25:54.000Z",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "combined_tvl": {
       "status": "FRESH",
       "url": "https://api.llama.fi/protocol/fluid",
-      "observed_at": "2026-12-19T17:47:11+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T18:48:11+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "lending_tvl": {
       "status": "FRESH",
       "url": "https://api.llama.fi/protocol/fluid-lending",
-      "observed_at": "2026-12-19T17:44:23+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T18:48:11+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "dex_tvl": {
       "status": "FRESH",
       "url": "https://api.llama.fi/protocol/fluid-dex",
-      "observed_at": "2026-12-19T18:34:23+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T18:12:47+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "fees": {
       "status": "FRESH",
       "url": "https://api.llama.fi/summary/fees/fluid?dataType=dailyFees",
-      "observed_at": "2026-12-19T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T00:00:00+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "revenue": {
       "status": "FRESH",
       "url": "https://api.llama.fi/summary/fees/fluid?dataType=dailyRevenue",
-      "observed_at": "2026-12-19T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T00:00:00+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "holders_revenue": {
       "status": "FRESH",
       "url": "https://api.llama.fi/summary/fees/fluid?dataType=dailyHoldersRevenue",
-      "observed_at": "2026-12-19T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T00:00:00+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "lending_revenue": {
       "status": "FRESH",
       "url": "https://api.llama.fi/summary/fees/fluid-lending?dataType=dailyRevenue",
-      "observed_at": "2026-12-18T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-19T00:00:00+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "dex_revenue": {
       "status": "FRESH",
       "url": "https://api.llama.fi/summary/fees/fluid-dex?dataType=dailyRevenue",
-      "observed_at": "2026-12-19T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T00:00:00+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "dex_volume": {
       "status": "FRESH",
       "url": "https://api.llama.fi/summary/dexs/fluid-dex",
-      "observed_at": "2026-12-19T00:00:00+00:00",
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "observed_at": "2026-12-20T00:00:00+00:00",
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     },
     "governance": {
       "status": "FETCHED_OBSERVATION_UNDATED",
       "url": "https://gov.fluid.io/latest.json",
       "observed_at": null,
-      "retrieved_at": "2026-12-19T19:13:19.223466+00:00"
+      "retrieved_at": "2026-12-20T19:26:51.248314+00:00"
     }
   },
   "decision": {
